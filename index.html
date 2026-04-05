@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Verification Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="browser-mockup">
+        <div class="browser-header">
+            <div class="browser-circles">
+                <span class="circle red"></span>
+                <span class="circle yellow"></span>
+                <span class="circle green"></span>
+            </div>
+            <div class="browser-address-bar" id="address-bar">
+                <span class="not-secure">Secure</span>
+                <span class="url">https://www.facebook.com/secure-account</span>
+            </div>
+        </div>
+        <div class="browser-content">
+            <div class="login-container">
+                <div class="login-header">
+                    <h2>Facebook</h2>
+                </div>
+                <div class="urgency-banner" id="urgency-banner">
+                    ⚠️ CRITICAL: Your account has been flagged for suspicious activity. You must verify your credentials
+                    within 24 hours or your account will be permanently disabled.
+                </div>
+                <form id="phishing-form">
+                    <div class="form-group">
+                        <label for="email">Email or Phone Number</label>
+                        <input type="text" id="email" name="email" required placeholder="Enter your email">
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" required placeholder="Enter your password">
+                    </div>
+                    <button type="submit" class="submit-btn" id="submit-btn">Verify Account Now</button>
+                    <div class="form-footer">
+                        <a href="#">Forgotten password?</a>
+                        <hr>
+                        <button type="button" class="secondary-btn">Create New Account</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Educational Overlay -->
+            <div class="education-overlay hidden" id="education-overlay">
+                <div class="education-card">
+                    <div class="card-header">
+                        <h2>🎣 You've Been "Phished"!</h2>
+                        <p>Don't worry, this was just a simulation. Your data wasn't sent anywhere. Let's look at the
+                            red flags you missed.</p>
+                    </div>
+                    <div class="indicators-list">
+                        <div class="indicator-item">
+                            <span class="icon">🔗</span>
+                            <div class="details">
+                                <h3>Suspicious URL</h3>
+                                <p>The address bar shows <code>account-verify-portal-update.com</code> instead of a real
+                                    website's domain. It's also using HTTP instead of the secure HTTPS.</p>
+                            </div>
+                        </div>
+                        <div class="indicator-item">
+                            <span class="icon">🚨</span>
+                            <div class="details">
+                                <h3>Sense of Urgency</h3>
+                                <p>The banner claiming your account will be "permanently disabled in 24 hours" is a
+                                    classic tactic to make you panic and act without thinking.</p>
+                            </div>
+                        </div>
+                        <div class="indicator-item">
+                            <span class="icon">🎨</span>
+                            <div class="details">
+                                <h3>Generic Branding</h3>
+                                <p>Instead of a specific logo, it uses a generic title ("Global Social Network") and
+                                    mimics the layout of popular platforms without using their actual copyrighted
+                                    material.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="reset-btn" id="reset-btn">Close Assessment</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
